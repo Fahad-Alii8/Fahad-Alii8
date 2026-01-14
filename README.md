@@ -20,11 +20,12 @@
 
 ## 👨‍💻 About Me
 
-**Full-Stack Software Engineer** with 1+ year of experience building **end-to-end web applications** that automate business operations. Skilled in delivering solutions that **increase efficiency and reduce manual work by up to 30%**, while collaborating with cross-functional teams. Experienced in **modern JavaScript frameworks and backend technologies**.
+**Full-Stack Software Engineer** with **1+ year of hands-on experience** designing and developing **end-to-end web applications** that streamline and automate business operations. Proven ability to deliver **high-impact solutions** that improve efficiency and **reduce manual workloads by up to 30%**, while collaborating closely with **cross-functional teams**. Strong experience with **modern JavaScript frameworks and backend technologies**, a **results-driven mindset**, and a continuous focus on **building scalable, maintainable, and impactful software**.
+
 
 * Building projects to strengthen my skills
 * Continuously learning advanced JavaScript and backend technologies
-* Passionate about **clean, modular code**, documentation, and **automated testing**
+* Passionate about **clean, modular code**, documentation.
 
 ---
 
